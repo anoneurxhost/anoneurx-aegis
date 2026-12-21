@@ -35,6 +35,7 @@ const Navigation = () => {
     { name: "Trust", path: "/aegis/trust" },
     { name: "About", path: "/aegis/about" },
     { name: "FAQ", path: "/aegis/faq" },
+    { name: "Dashboard", path: "https://shield.anoneurx.com" },
   ];
 
   const pageOrder = navItems.map(item => item.path);

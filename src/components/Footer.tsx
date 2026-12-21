@@ -10,6 +10,7 @@ const Footer = () => {
         { name: "Overview", path: "/aegis" },
         { name: "How it works", path: "/aegis/how-it-works" },
         { name: "Early access", path: "/aegis/early-access" },
+        { name: "Dashboard", path: "https://shield.anoneurx.com" },
       ]
     },
     {
