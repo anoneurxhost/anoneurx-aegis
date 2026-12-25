@@ -221,10 +221,12 @@ const Navigation = () => {
       )}
 
       {/* Notification Panel */}
-      <NotificationPanel
-        isOpen={isNotificationOpen}
-        onClose={() => setIsNotificationOpen(false)}
-      />
+      {user && (
+        <NotificationPanel
+          isOpen={isNotificationOpen}
+          onClose={() => setIsNotificationOpen(false)}
+        />
+      )}
     </header>
   );
 };
